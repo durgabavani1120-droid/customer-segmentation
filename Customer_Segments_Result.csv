@@ -1,0 +1,21 @@
+CustomerID,Gender,Age,Annual Income (k$),Spending Score (1-100),Cluster,Customer Segment
+1,0,19,15,39,1,VIP - High Value
+2,0,21,15,81,1,VIP - High Value
+3,1,20,16,6,0,Standard Customers
+4,1,23,16,77,2,Young Spenders
+5,1,31,17,40,0,Standard Customers
+6,1,22,17,76,2,Young Spenders
+7,1,35,18,6,0,Standard Customers
+8,1,23,18,94,2,Young Spenders
+9,0,64,19,3,3,Budget Conscious
+10,1,30,19,72,2,Young Spenders
+11,0,67,19,14,3,Budget Conscious
+12,1,35,19,99,2,Young Spenders
+13,1,58,20,15,0,Standard Customers
+14,1,24,20,77,2,Young Spenders
+15,0,37,20,13,3,Budget Conscious
+16,0,22,20,79,1,VIP - High Value
+17,1,35,21,35,0,Standard Customers
+18,0,20,21,66,1,VIP - High Value
+19,0,52,23,29,3,Budget Conscious
+20,1,35,23,98,2,Young Spenders
